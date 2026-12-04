@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="154" viewBox="0 0 1200 154" role="img"><title>Engineering proof points</title>
+<defs><linearGradient id="g"><stop stop-color="#142341"/><stop offset="1" stop-color="#133c44"/></linearGradient></defs>
+<rect width="1200" height="154" rx="15" fill="#101e32"/>
+<g fill="url(#g)" stroke="#435e77"><rect x="15" y="15" width="377" height="124" rx="11"/><rect x="412" y="15" width="376" height="124" rx="11"/><rect x="808" y="15" width="377" height="124" rx="11"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><g fill="#6fe0df" font-weight="700" font-size="32"><text x="36" y="59">~80%</text><text x="433" y="59">50 / 3</text><text x="829" y="59">2× AWS</text></g>
+<g fill="#f1f6ff" font-weight="700" font-size="18"><text x="36" y="86">ML runtime reduction</text><text x="433" y="86">Questions audited / flagged</text><text x="829" y="86">Certified credentials</text></g>
+<g fill="#acc2d8" font-size="14"><text x="36" y="111">Legacy code optimization · UAH</text><text x="433" y="111">Scope-check dry run · OpoTestify</text><text x="829" y="111">Machine Learning &amp; AI Practitioner</text></g></g>
+</svg>

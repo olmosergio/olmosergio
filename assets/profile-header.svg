@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">Sergio Olmos, Applied AI Engineer</title><desc id="desc">Dark gradient profile banner, luminous agent workflow nodes and engineering focus.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07131d"/><stop offset=".55" stop-color="#151c3f"/><stop offset="1" stop-color="#0a3543"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#a78bfa"/><stop offset=".55" stop-color="#4ed9e1"/><stop offset="1" stop-color="#54e7b2"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#725ff8" stop-opacity=".42"/><stop offset="1" stop-color="#725ff8" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#b1c8e8" opacity=".16"/></pattern>
+ <clipPath id="clip"><rect width="1200" height="330" rx="20"/></clipPath>
+ <style>.dash{stroke-dasharray:9 10;animation:flow 9s linear infinite}@keyframes flow{to{stroke-dashoffset:-152}}.pulse{animation:pulse 3.5s ease-in-out infinite}@keyframes pulse{50%{opacity:.45}}@media(prefers-reduced-motion:reduce){.dash,.pulse{animation:none}}</style>
+</defs>
+<g clip-path="url(#clip)">
+ <rect width="1200" height="330" fill="url(#bg)"/>
+ <rect width="1200" height="330" fill="url(#grid)"/>
+ <ellipse cx="1030" cy="24" rx="420" ry="310" fill="url(#glow)"/>
+ <path d="M0 326 C360 277 480 360 765 311 S1060 270 1200 292 V330H0Z" fill="#0b142b" opacity=".8"/>
+ <path d="M0 320 C340 272 520 345 788 302 S1060 264 1200 280" fill="none" stroke="url(#accent)" stroke-width="3" opacity=".7"/>
+ <rect x="49" y="43" width="214" height="34" rx="17" fill="#283753" stroke="#6e82b5" stroke-opacity=".7"/>
+ <circle cx="67" cy="60" r="4.5" fill="#5be6be" class="pulse"/><text x="80" y="65" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" letter-spacing="1.8" fill="#dce7ff">APPLIED AI ENGINEER</text>
+ <text x="48" y="165" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="86" letter-spacing="-4" fill="#f8faff">Sergio Olmos</text>
+ <text x="54" y="211" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="600" fill="url(#accent)">Agents · RAG · LLM evaluation</text>
+ <text x="55" y="251" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#c4d1e6">Build with evidence. Evaluate every step.</text>
+ <text x="55" y="285" font-family="monospace" font-size="13" fill="#93a9c9" letter-spacing="1.2">MADRID, SPAIN // OPEN TO INTERNATIONAL TEAMS</text>
+ <g transform="translate(782 37)">
+  <path d="M72 73H242M72 73V203M242 73V203M72 203H242M72 73L242 203M242 73L72 203" fill="none" stroke="#91bde4" stroke-width="1.5" opacity=".28"/>
+  <path class="dash" d="M72 73H242V203H72Z" fill="none" stroke="url(#accent)" opacity=".9" stroke-width="3"/>
+  <g fill="#142a47" stroke="#6596d8"><rect x="0" y="36" width="144" height="75" rx="14"/><rect x="170" y="36" width="144" height="75" rx="14"/><rect x="0" y="166" width="144" height="75" rx="14"/><rect x="170" y="166" width="144" height="75" rx="14"/></g>
+  <g font-family="Arial,Helvetica,sans-serif" text-anchor="middle" font-size="14" fill="#dceaff" font-weight="bold">
+  <text x="72" y="64">RETRIEVAL</text><text x="242" y="64">AGENTS</text><text x="72" y="194">TRACING</text><text x="242" y="194">EVALUATION</text></g>
+  <g stroke="#69e5e7" fill="none" stroke-width="2.4"><path d="M48 84h48M57 91h30"/><path d="M224 85h36M224 92h18"/><path d="M43 220l14-11 13 7 13-16 15 8"/><path d="M231 213l9 9 15-19"/></g>
+  <circle cx="157" cy="138" r="25" fill="#102c42" stroke="#55e9c0" stroke-width="2"/><circle cx="157" cy="138" r="8" fill="#55e9c0" class="pulse"/>
+ </g>
+</g></svg>

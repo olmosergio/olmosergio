@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="256" viewBox="0 0 1200 256" role="img"><title>OpoTestify retrieval, question generation and independent review architecture</title>
+<defs><linearGradient id="bg"><stop stop-color="#112238"/><stop offset="1" stop-color="#153c45"/></linearGradient><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0l8 4-8 4z" fill="#65d9e8"/></marker></defs>
+<rect width="1200" height="256" rx="15" fill="url(#bg)"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="28" y="33" font-size="16" font-weight="bold" letter-spacing="1.4" fill="#8aeae7">OPOTESTIFY · SOURCE-GROUNDED QUESTION PIPELINE</text>
+<g fill="#172e48" stroke="#507797"><rect x="28" y="60" width="196" height="73" rx="10"/><rect x="260" y="60" width="196" height="73" rx="10"/><rect x="492" y="60" width="196" height="73" rx="10"/><rect x="724" y="60" width="196" height="73" rx="10"/><rect x="956" y="60" width="216" height="73" rx="10" stroke="#6ee4b9" fill="#143c40"/></g>
+<g stroke="#65d9e8" stroke-width="2" marker-end="url(#arrow)"><path d="M224 96h30"/><path d="M456 96h30"/><path d="M688 96h30"/><path d="M920 96h30"/></g>
+<g text-anchor="middle" font-size="18" font-weight="700" fill="#f6fbff"><text x="126" y="88">BOE Articles</text><text x="358" y="88">E5 + Qdrant</text><text x="590" y="88">Question generation</text><text x="822" y="88">Independent review</text><text x="1064" y="88">Human review</text></g>
+<g text-anchor="middle" font-size="13" fill="#b5cee2"><text x="126" y="111">Official source</text><text x="358" y="111">Semantic retrieval + scope</text><text x="590" y="111">Source-linked questions</text><text x="822" y="111">No answer-key leakage</text><text x="1064" y="111">Disagreements / exceptions</text></g>
+<path d="M125 133V177M357 133V177M589 133V177M821 133V177M1063 133V177" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="4 5"/>
+<rect x="28" y="177" width="1144" height="53" rx="9" fill="#222d54" stroke="#9a91ee"/><text x="49" y="199" fill="#dedbff" font-weight="bold" font-size="16">LANGFUSE</text><text x="49" y="217" font-size="13" fill="#c5caed">Retrieval inspection · traces of independent reviewers · investigations of reported questions</text>
+</g></svg>
