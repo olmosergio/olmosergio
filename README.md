@@ -25,9 +25,9 @@ Before RPA, I worked on ML and data pipelines at **Universidad de Alcalá** and 
 ## 🎓 Credentials
 
 <p align="center">
-  <img src="./assets/cert-aws-ml.svg" alt="AWS Certified Machine Learning Engineer — Associate" width="280"/>
-  <img src="./assets/cert-aws-ai.svg" alt="AWS Certified AI Practitioner" width="280"/>
-  <img src="./assets/cert-tensorflow-cert.svg" alt="DeepLearning.AI TensorFlow Developer" width="280"/>
+  <a href="https://www.credly.com/badges/88f584cf-bac7-4964-8402-edbdc7a6a6cf/public_url"><img src="./assets/cert-aws-ml.svg" alt="AWS Certified Machine Learning Engineer — Associate" width="280"/></a>
+  <a href="https://www.credly.com/badges/c2451daf-55e2-4263-9bff-08774a405805/public_url"><img src="./assets/cert-aws-ai.svg" alt="AWS Certified AI Practitioner" width="280"/></a>
+  <a href="https://www.coursera.org/account/accomplishments/professional-cert/P2T8T8GCD4IP"><img src="./assets/cert-tensorflow-cert.svg" alt="DeepLearning.AI TensorFlow Developer" width="280"/></a>
 </p>
 
 **MSc — Artificial Intelligence specialization**
