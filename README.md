@@ -1,6 +1,9 @@
 <img src="./assets/profile-header.svg" alt="Sergio Olmos — Applied AI Engineer · Agents, RAG and LLM evaluation" width="100%"/>
 
 <p align="center">
+  <a href="https://olmosergio.github.io/en/">
+    <img src="./assets/badge-portfolio.svg" alt="Professional portfolio" width="130" height="39"/>
+  </a>
   <a href="https://www.linkedin.com/in/sergio-olmos-cubilla/">
     <img src="./assets/badge-linkedin.svg" alt="LinkedIn" width="101" height="39"/>
   </a>
